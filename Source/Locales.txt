@@ -1,4 +1,4 @@
-Dil~Language~语言~भाषा~Idioma~اللغة~Langue~ভাষা~Idioma~Язык~زبان
+﻿Dil~Language~语言~भाषा~Idioma~اللغة~Langue~ভাষা~Idioma~Язык~زبان
 YEREL~LOCAL~本地~स्थानीय~LOCAL~محلي~LOCAL~স্থানীয়~LOCAL~ЛОК.~مقامی
 Ekran görüntüsü düzenleyici~Screenshot editor~截图编辑器~स्क्रीनशॉट संपादक~Editor de capturas~محرر لقطات الشاشة~Éditeur de captures~স্ক্রিনশট সম্পাদনা~Editor de capturas~Редактор скриншотов~اسکرین شاٹ ایڈیٹر
 Bir görselle başla~Start with an image~打开一张图片开始~किसी चित्र से शुरू करें~Empieza con una imagen~ابدأ بصورة~Commencez par une image~একটি ছবি দিয়ে শুরু করুন~Comece com uma imagem~Откройте изображение~ایک تصویر سے شروع کریں
@@ -74,3 +74,87 @@ Logo açılamadı.~Could not open the logo.~无法打开标志。~लोगो �
 Önizleme oluşturulamadı.~Could not create a preview.~无法生成预览。~पूर्वावलोकन नहीं बन सका।~No se pudo generar la vista previa.~تعذّر إنشاء المعاينة.~Impossible de créer l’aperçu.~পূর্বরূপ তৈরি করা যায়নি।~Não foi possível gerar a prévia.~Не удалось создать предпросмотр.~پیش منظر نہیں بن سکا۔
 Dosya kaydedilemedi.~Could not save the file.~无法保存文件。~फ़ाइल सहेजी नहीं जा सकी।~No se pudo guardar el archivo.~تعذّر حفظ الملف.~Impossible d’enregistrer le fichier.~ফাইল সংরক্ষণ করা যায়নি।~Não foi possível salvar o arquivo.~Не удалось сохранить файл.~فائل محفوظ نہیں ہو سکی۔
 En fazla 30 megapiksel bir görsel seç.~Choose an image up to 30 megapixels.~请选择不超过 3000 万像素的图片。~30 मेगापिक्सेल तक का चित्र चुनें।~Elige una imagen de hasta 30 megapíxeles.~اختر صورة لا تتجاوز 30 ميغابكسل.~Choisissez une image de 30 mégapixels maximum.~সর্বোচ্চ ৩০ মেগাপিক্সেলের ছবি বেছে নিন।~Escolha uma imagem de até 30 megapixels.~Выберите изображение не более 30 мегапикселей.~زیادہ سے زیادہ 30 میگا پکسل کی تصویر منتخب کریں۔
+Biçim~Format~格式~फ़ॉर्मेट~Formato~التنسيق~Format~ফরম্যাট~Formato~Формат~فارمیٹ
+Kalite (%)~Quality (%)~质量 (%)~गुणवत्ता (%)~Calidad (%)~الجودة (%)~Qualité (%)~মান (%)~Qualidade (%)~Качество (%)~معیار (%)
+Sunum~Presentation~展示~प्रस्तुति~Presentación~العرض~Présentation~উপস্থাপনা~Apresentação~Оформление~پیشکش
+Yok~None~无~कोई नहीं~Ninguno~بلا~Aucun~কোনোটিই নয়~Nenhum~Нет~کوئی نہیں
+Düz renk~Solid color~纯色~ठोस रंग~Color sólido~لون موحّد~Couleur unie~একক রং~Cor sólida~Сплошной цвет~ٹھوس رنگ
+Geçişli renk~Gradient~渐变~ग्रेडिएंट~Degradado~تدرّج لوني~Dégradé~গ্রেডিয়েন্ট~Degradê~Градиент~تدریجی رنگ
+Pencere çerçevesi~Window frame~窗口边框~विंडो फ़्रेम~Marco de ventana~إطار النافذة~Cadre de fenêtre~উইন্ডোর ফ্রেম~Moldura de janela~Рамка окна~ونڈو فریم
+Çerçevesiz~No frame~无边框~बिना फ़्रेम~Sin marco~بلا إطار~Sans cadre~ফ্রেম নেই~Sem moldura~Без рамки~بغیر فریم
+Tarayıcı~Browser~浏览器~ब्राउज़र~Navegador~المتصفح~Navigateur~ব্রাউজার~Navegador~Браузер~براؤزر
+Boşluk (%)~Padding (%)~留白 (%)~पैडिंग (%)~Margen (%)~الهوامش (%)~Marges (%)~ফাঁকা জায়গা (%)~Margem (%)~Поля (%)~حاشیہ (%)
+Köşe (%)~Corners (%)~圆角 (%)~कोने (%)~Esquinas (%)~الزوايا (%)~Coins (%)~কোণ (%)~Cantos (%)~Углы (%)~کونے (%)
+Gölge (%)~Shadow (%)~阴影 (%)~छाया (%)~Sombra (%)~الظل (%)~Ombre (%)~ছায়া (%)~Sombra (%)~Тень (%)~سایہ (%)
+Renk 1~Color 1~颜色 1~रंग 1~Color 1~اللون 1~Couleur 1~রং 1~Cor 1~Цвет 1~رنگ 1
+Renk 2~Color 2~颜色 2~रंग 2~Color 2~اللون 2~Couleur 2~রং 2~Cor 2~Цвет 2~رنگ 2
+Kaydet~Save~保存~सहेजें~Guardar~حفظ~Enregistrer~সংরক্ষণ~Salvar~Сохранить~محفوظ کریں
+Bulanıklaştır~Blur~模糊~धुंधला करें~Desenfocar~تمويه~Flouter~ঝাপসা করুন~Desfocar~Размытие~دھندلا کریں
+Pikselleştir~Pixelate~像素化~पिक्सेलेट करें~Pixelar~بكسلة~Pixelliser~পিক্সেল করুন~Pixelizar~Пикселизация~پکسل بنائیں
+Maskeyi taşı / boyutlandır~Move / resize mask~移动 / 调整遮罩~मास्क खिसकाएँ / आकार बदलें~Mover / redimensionar máscara~نقل القناع / تغيير حجمه~Déplacer / redimensionner le masque~মাস্ক সরান / আকার বদলান~Mover / redimensionar máscara~Переместить / изменить размер маски~ماسک منتقل کریں / سائز بدلیں
+Görsel efekt~Visual effect~视觉效果~दृश्य प्रभाव~Efecto visual~تأثير مرئي~Effet visuel~দৃশ্য প্রভাব~Efeito visual~Визуальный эффект~بصری اثر
+Seçili~Selected~已选中~चयनित~Seleccionado~محدّد~Sélectionné~নির্বাচিত~Selecionado~Выбрано~منتخب
+Kırp~Crop~裁剪~काटें~Recortar~اقتصاص~Recadrer~ছাঁটুন~Recortar~Обрезка~تراشیں
+Kırpma oranı~Crop ratio~裁剪比例~क्रॉप अनुपात~Proporción de recorte~نسبة الاقتصاص~Ratio de recadrage~ছাঁটাইয়ের অনুপাত~Proporção de recorte~Пропорции обрезки~تراشنے کا تناسب
+Serbest~Freeform~自由~मुक्त~Libre~حر~Libre~মুক্ত~Livre~Свободно~آزاد
+Kırpmayı kaldır~Clear crop~清除裁剪~क्रॉप हटाएँ~Quitar recorte~إلغاء الاقتصاص~Effacer le recadrage~ছাঁটাই বাতিল~Remover recorte~Сбросить обрезку~تراشنا ہٹائیں
+Adım numarası~Step marker~步骤编号~चरण अंक~Número de paso~رقم الخطوة~Repère d’étape~ধাপ নম্বর~Número de etapa~Номер шага~مرحلے کا نمبر
+Sola hizala~Align left~左对齐~बाएँ करें~Alinear a la izquierda~محاذاة لليسار~Aligner à gauche~বামে সারিবদ্ধ~Alinhar à esquerda~По левому краю~بائیں سیدھ
+Ortala~Center~居中~केंद्र में~Centrar~توسيط~Centrer~কেন্দ্রে~Centralizar~По центру~مرکز
+Sağa hizala~Align right~右对齐~दाएँ करें~Alinear a la derecha~محاذاة لليمين~Aligner à droite~ডানে সারিবদ্ধ~Alinhar à direita~По правому краю~دائیں سیدھ
+Öğe seçilmedi~No item selected~未选择项目~कोई वस्तु नहीं चुनी गई~Ningún objeto seleccionado~لم يتم تحديد عنصر~Aucun élément sélectionné~কোনো উপাদান নির্বাচিত নয়~Nenhum item selecionado~Элемент не выбран~کوئی شے منتخب نہیں
+Panoya kopyala~Copy image~复制图像~चित्र कॉपी करें~Copiar imagen~نسخ الصورة~Copier l’image~ছবি কপি করুন~Copiar imagem~Копировать изображение~تصویر کاپی کریں
+Görsel panoya kopyalandı.~Image copied to clipboard.~图像已复制到剪贴板。~चित्र क्लिपबोर्ड में कॉपी हो गया।~Imagen copiada al portapapeles.~تم نسخ الصورة إلى الحافظة.~Image copiée dans le presse-papiers.~ছবি ক্লিপবোর্ডে কপি হয়েছে।~Imagem copiada para a área de transferência.~Изображение скопировано в буфер обмена.~تصویر کلپ بورڈ پر کاپی ہو گئی۔
+Yakınlaştırma~Zoom~缩放~ज़ूम~Zoom~التكبير~Zoom~জুম~Zoom~Масштаб~زوم
+Sığdır~Fit~适应窗口~फ़िट~Ajustar~ملاءمة~Ajuster~মাপসই~Ajustar~Вписать~موزوں کریں
+Düzenlemeye dön~Back to editing~返回编辑~संपादन पर लौटें~Volver a editar~العودة إلى التحرير~Revenir à l’édition~সম্পাদনায় ফিরুন~Voltar à edição~Вернуться к редактированию~تدوین پر واپس جائیں
+Görünüm~Appearance~外观~दिखावट~Apariencia~المظهر~Apparence~চেহারা~Aparência~Внешний вид~ظاہری شکل
+Sistem~System~跟随系统~सिस्टम~Sistema~النظام~Système~সিস্টেম~Sistema~Системная~سسٹم
+Açık~Light~浅色~हल्का~Claro~فاتح~Clair~হালকা~Claro~Светлая~روشن
+Koyu~Dark~深色~गहरा~Oscuro~داكن~Sombre~গাঢ়~Escuro~Тёмная~گہرا
+Ekran yakala~Capture screen~截图~स्क्रीन कैप्चर~Capturar pantalla~التقاط الشاشة~Capturer l’écran~স্ক্রিন ধারণ~Capturar tela~Снимок экрана~اسکرین کیپچر
+Tam ekran~Full screen~整个屏幕~पूरी स्क्रीन~Pantalla completa~ملء الشاشة~Plein écran~পূর্ণ পর্দা~Tela inteira~Весь экран~پوری اسکرین
+Etkin pencere~Active window~活动窗口~सक्रिय विंडो~Ventana activa~النافذة النشطة~Fenêtre active~সক্রিয় উইন্ডো~Janela ativa~Активное окно~فعال ونڈو
+Seçili alan~Selected area~所选区域~चयनित क्षेत्र~Área seleccionada~المنطقة المحددة~Zone sélectionnée~নির্বাচিত এলাকা~Área selecionada~Выбранная область~منتخب علاقہ
+Genel yakalama kısayolu~Global capture shortcut~全局截图快捷键~ग्लोबल कैप्चर शॉर्टकट~Atajo global de captura~اختصار الالتقاط العام~Raccourci global de capture~গ্লোবাল ধারণ শর্টকাট~Atalho global de captura~Глобальная клавиша снимка~عالمی کیپچر شارٹ کٹ
+Kapalı~Off~关闭~बंद~Desactivado~إيقاف~Désactivé~বন্ধ~Desativado~Выкл.~بند
+Hassas veri tara~Scan for sensitive data~扫描敏感数据~संवेदनशील डेटा ढूँढें~Buscar datos sensibles~فحص البيانات الحساسة~Détecter les données sensibles~সংবেদনশীল তথ্য খুঁজুন~Buscar dados sensíveis~Найти конфиденциальные данные~حساس ڈیٹا تلاش کریں
+Maske önerileri~Mask suggestions~遮盖建议~मास्क के सुझाव~Máscaras sugeridas~اقتراحات الحجب~Suggestions de masquage~মাস্কের পরামর্শ~Sugestões de máscara~Предложения по скрытию~ماسک کی تجاویز
+E-posta~Email~电子邮件~ईमेल~Correo electrónico~بريد إلكتروني~E-mail~ইমেল~E-mail~Электронная почта~ای میل
+API anahtarı~API key~API 密钥~API कुंजी~Clave API~مفتاح API~Clé API~API কী~Chave de API~Ключ API~API کلید
+Seçilenleri maskele~Mask selected items~遮盖所选内容~चयनित को छिपाएँ~Ocultar selección~حجب العناصر المحددة~Masquer la sélection~নির্বাচিত অংশ ঢাকুন~Ocultar seleção~Скрыть выбранное~منتخب اشیا چھپائیں
+İptal~Cancel~取消~रद्द करें~Cancelar~إلغاء~Annuler~বাতিল~Cancelar~Отмена~منسوخ کریں
+Ön ayarlar~Presets~预设~प्रीसेट~Ajustes predefinidos~الإعدادات المسبقة~Préréglages~প্রিসেট~Predefinições~Предустановки~پری سیٹس
+Ön ayarı kaydet~Save preset~保存预设~प्रीसेट सहेजें~Guardar ajuste~حفظ الإعداد المسبق~Enregistrer le préréglage~প্রিসেট সংরক্ষণ~Salvar predefinição~Сохранить предустановку~پری سیٹ محفوظ کریں
+Uygula~Apply~应用~लागू करें~Aplicar~تطبيق~Appliquer~প্রয়োগ~Aplicar~Применить~لاگو کریں
+WebP kodlayıcısı yanıt vermedi.~The WebP encoder timed out.~The WebP encoder timed out.~The WebP encoder timed out.~The WebP encoder timed out.~The WebP encoder timed out.~The WebP encoder timed out.~The WebP encoder timed out.~The WebP encoder timed out.~The WebP encoder timed out.~The WebP encoder timed out.
+WebP kodlama başarısız.~WebP encoding failed.~WebP encoding failed.~WebP encoding failed.~WebP encoding failed.~WebP encoding failed.~WebP encoding failed.~WebP encoding failed.~WebP encoding failed.~WebP encoding failed.~WebP encoding failed.
+Siyah maske yok. Bulanıklaştırma ve pikselleştirme hassas verileri güvenli biçimde gizlemez. Devam edilsin mi?~No black mask is present. Blur and pixelation do not securely hide sensitive information. Continue?~No black mask is present. Blur and pixelation do not securely hide sensitive information. Continue?~No black mask is present. Blur and pixelation do not securely hide sensitive information. Continue?~No black mask is present. Blur and pixelation do not securely hide sensitive information. Continue?~No black mask is present. Blur and pixelation do not securely hide sensitive information. Continue?~No black mask is present. Blur and pixelation do not securely hide sensitive information. Continue?~No black mask is present. Blur and pixelation do not securely hide sensitive information. Continue?~No black mask is present. Blur and pixelation do not securely hide sensitive information. Continue?~No black mask is present. Blur and pixelation do not securely hide sensitive information. Continue?~No black mask is present. Blur and pixelation do not securely hide sensitive information. Continue?
+Seçilen biçim için doğru uzantıyı kullan.~Use the file extension for the selected format.~Use the file extension for the selected format.~Use the file extension for the selected format.~Use the file extension for the selected format.~Use the file extension for the selected format.~Use the file extension for the selected format.~Use the file extension for the selected format.~Use the file extension for the selected format.~Use the file extension for the selected format.~Use the file extension for the selected format.
+Kaydedildi:~Saved:~Saved:~Saved:~Saved:~Saved:~Saved:~Saved:~Saved:~Saved:~Saved:
+Yakalanacak alan çok büyük veya geçersiz.~The capture area is too large or invalid.~The capture area is too large or invalid.~The capture area is too large or invalid.~The capture area is too large or invalid.~The capture area is too large or invalid.~The capture area is too large or invalid.~The capture area is too large or invalid.~The capture area is too large or invalid.~The capture area is too large or invalid.~The capture area is too large or invalid.
+Alanı sürükleyerek seç · Esc: iptal~Drag to select an area · Esc: cancel~Drag to select an area · Esc: cancel~Drag to select an area · Esc: cancel~Drag to select an area · Esc: cancel~Drag to select an area · Esc: cancel~Drag to select an area · Esc: cancel~Drag to select an area · Esc: cancel~Drag to select an area · Esc: cancel~Drag to select an area · Esc: cancel~Drag to select an area · Esc: cancel
+Kısayol başka bir uygulama tarafından kullanılıyor.~Another app is using this shortcut.~Another app is using this shortcut.~Another app is using this shortcut.~Another app is using this shortcut.~Another app is using this shortcut.~Another app is using this shortcut.~Another app is using this shortcut.~Another app is using this shortcut.~Another app is using this shortcut.~Another app is using this shortcut.
+Ekran yakalanamadı.~Screen capture failed.~Screen capture failed.~Screen capture failed.~Screen capture failed.~Screen capture failed.~Screen capture failed.~Screen capture failed.~Screen capture failed.~Screen capture failed.~Screen capture failed.
+Metin cihazda taranıyor…~Scanning text on this device…~Scanning text on this device…~Scanning text on this device…~Scanning text on this device…~Scanning text on this device…~Scanning text on this device…~Scanning text on this device…~Scanning text on this device…~Scanning text on this device…~Scanning text on this device…
+Hassas veri örüntüsü bulunamadı. Görseli yine de kontrol et.~No sensitive data patterns found. Check the image manually.~No sensitive data patterns found. Check the image manually.~No sensitive data patterns found. Check the image manually.~No sensitive data patterns found. Check the image manually.~No sensitive data patterns found. Check the image manually.~No sensitive data patterns found. Check the image manually.~No sensitive data patterns found. Check the image manually.~No sensitive data patterns found. Check the image manually.~No sensitive data patterns found. Check the image manually.~No sensitive data patterns found. Check the image manually.
+Metin taraması tamamlanamadı.~Text scan could not be completed.~Text scan could not be completed.~Text scan could not be completed.~Text scan could not be completed.~Text scan could not be completed.~Text scan could not be completed.~Text scan could not be completed.~Text scan could not be completed.~Text scan could not be completed.~Text scan could not be completed.
+Windows OCR için tanıma dili bulunamadı.~No Windows OCR recognition language is installed.~No Windows OCR recognition language is installed.~No Windows OCR recognition language is installed.~No Windows OCR recognition language is installed.~No Windows OCR recognition language is installed.~No Windows OCR recognition language is installed.~No Windows OCR recognition language is installed.~No Windows OCR recognition language is installed.~No Windows OCR recognition language is installed.~No Windows OCR recognition language is installed.
+Aynı adlı ön ayar değiştirilsin mi?~Replace the preset with this name?~Replace the preset with this name?~Replace the preset with this name?~Replace the preset with this name?~Replace the preset with this name?~Replace the preset with this name?~Replace the preset with this name?~Replace the preset with this name?~Replace the preset with this name?~Replace the preset with this name?
+En fazla 40 ön ayar kaydedilebilir.~You can save up to 40 presets.~You can save up to 40 presets.~You can save up to 40 presets.~You can save up to 40 presets.~You can save up to 40 presets.~You can save up to 40 presets.~You can save up to 40 presets.~You can save up to 40 presets.~You can save up to 40 presets.~You can save up to 40 presets.
+
+Etkin pencereye geçilemedi.~Could not activate the previous window.~无法激活上一个窗口。~पिछली विंडो सक्रिय नहीं हो सकी।~No fue posible activar la ventana anterior.~تعذّر تنشيط النافذة السابقة.~Impossible d’activer la fenêtre précédente.~আগের উইন্ডোটি সক্রিয় করা যায়নি।~Não foi possível ativar a janela anterior.~Не удалось активировать предыдущее окно.~پچھلی ونڈو فعال نہیں ہو سکی۔
+
+Görselden metin çıkar~Extract text from image~从图像提取文字~चित्र से टेक्स्ट निकालें~Extraer texto de la imagen~استخراج النص من الصورة~Extraire le texte de l’image~ছবি থেকে লেখা বের করুন~Extrair texto da imagem~Извлечь текст из изображения~تصویر سے متن نکالیں
+Metni okumak için alanı sürükle.~Drag to select an area to read.~拖动选择要识别的区域。~पढ़ने के लिए क्षेत्र चुनें।~Arrastra para seleccionar el área.~اسحب لتحديد منطقة القراءة.~Faites glisser pour sélectionner une zone.~পড়ার এলাকা টেনে বেছে নিন।~Arraste para selecionar a área.~Перетащите, чтобы выбрать область.~پڑھنے کا علاقہ منتخب کرنے کے لیے گھسیٹیں۔
+Tüm görseli oku~Read whole image~读取整张图~पूरा चित्र पढ़ें~Leer toda la imagen~قراءة الصورة كاملة~Lire toute l’image~পুরো ছবি পড়ুন~Ler toda a imagem~Читать всё изображение~پوری تصویر پڑھیں
+Metni kopyala~Copy text~复制文字~टेक्स्ट कॉपी करें~Copiar texto~نسخ النص~Copier le texte~লেখা কপি করুন~Copiar texto~Копировать текст~متن کاپی کریں
+Metin kopyalandı.~Text copied.~文字已复制。~टेक्स्ट कॉपी किया गया।~Texto copiado.~تم نسخ النص.~Texte copié.~লেখা কপি হয়েছে।~Texto copiado.~Текст скопирован.~متن کاپی ہو گیا۔
+Seçilen alanda metin bulunamadı.~No text found in the selected area.~所选区域未找到文字。~चुने क्षेत्र में टेक्स्ट नहीं मिला।~No se encontró texto en el área.~لم يتم العثور على نص في المنطقة.~Aucun texte dans la zone sélectionnée.~নির্বাচিত এলাকায় লেখা পাওয়া যায়নি।~Nenhum texto na área selecionada.~В выбранной области нет текста.~منتخب علاقے میں متن نہیں ملا۔
+Cihazda okundu. Kopyalamadan önce metni kontrol et.~Recognized on this device. Review the text before copying.~已在此设备上识别。复制前请检查文字。~इस डिवाइस पर पहचान हुई। कॉपी करने से पहले जाँचें।~Reconocido en este dispositivo. Revisa el texto antes de copiarlo.~تم التعرف محليًا. راجع النص قبل نسخه.~Reconnu sur cet appareil. Vérifiez le texte avant de le copier.~এই ডিভাইসেই পড়া হয়েছে। কপি করার আগে দেখুন।~Reconhecido neste dispositivo. Revise antes de copiar.~Распознано на устройстве. Проверьте текст перед копированием.~اسی ڈیوائس پر پڑھا گیا۔ کاپی کرنے سے پہلے متن دیکھ لیں۔
+
+Metin çıkar~Extract text~提取文本~टेक्स्ट निकालें~Extraer texto~استخراج النص~Extraire le texte~লেখা বের করুন~Extrair texto~Извлечь текст~متن نکالیں
+Görseli kaldır~Clear image~移除图像~चित्र हटाएँ~Quitar imagen~إزالة الصورة~Retirer l’image~ছবি সরান~Remover imagem~Убрать изображение~تصویر ہٹائیں
+Çalışma alanındaki düzenlemeler kaldırılacak. Dosya silinmeyecek. Devam edilsin mi?~Workspace edits will be cleared. The file will not be deleted. Continue?~将清除工作区编辑，不会删除文件。是否继续？~कार्य क्षेत्र के बदलाव हटेंगे। फ़ाइल नहीं मिटेगी। जारी रखें?~Se borrarán las ediciones del área de trabajo. El archivo no se eliminará. ¿Continuar?~ستُزال تعديلات مساحة العمل. لن يُحذف الملف. هل تريد المتابعة؟~Les modifications de l’espace de travail seront effacées. Le fichier ne sera pas supprimé. Continuer ?~কর্মক্ষেত্রের সম্পাদনা মুছে যাবে। ফাইল মুছবে না। চালিয়ে যাবেন?~As edições da área de trabalho serão limpas. O arquivo não será excluído. Continuar?~Правки в рабочей области будут удалены. Файл останется. Продолжить?~کام کی جگہ کی تبدیلیاں ہٹ جائیں گی۔ فائل حذف نہیں ہوگی۔ جاری رکھیں؟
+
+Kapat~Close~关闭~बंद करें~Cerrar~إغلاق~Fermer~বন্ধ করুন~Fechar~Закрыть~بند کریں

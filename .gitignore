@@ -9,3 +9,5 @@ obj/
 *.msix
 *.zip
 .env*
+
+/WebP/cwebp.exe*

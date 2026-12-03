@@ -1,0 +1,76 @@
+Dil~Language~语言~भाषा~Idioma~اللغة~Langue~ভাষা~Idioma~Язык~زبان
+YEREL~LOCAL~本地~स्थानीय~LOCAL~محلي~LOCAL~স্থানীয়~LOCAL~ЛОК.~مقامی
+Ekran görüntüsü düzenleyici~Screenshot editor~截图编辑器~स्क्रीनशॉट संपादक~Editor de capturas~محرر لقطات الشاشة~Éditeur de captures~স্ক্রিনশট সম্পাদনা~Editor de capturas~Редактор скриншотов~اسکرین شاٹ ایڈیٹر
+Bir görselle başla~Start with an image~打开一张图片开始~किसी चित्र से शुरू करें~Empieza con una imagen~ابدأ بصورة~Commencez par une image~একটি ছবি দিয়ে শুরু করুন~Comece com uma imagem~Откройте изображение~ایک تصویر سے شروع کریں
+Bir dosya aç, buraya sürükle ya da panodan yapıştır.~Open a file, drop it here, or paste from the clipboard.~打开文件、拖放到此处，或从剪贴板粘贴。~फ़ाइल खोलें, यहाँ खींचें या क्लिपबोर्ड से चिपकाएँ।~Abre un archivo, arrástralo aquí o pégalo desde el portapapeles.~افتح ملفًا أو اسحبه هنا أو الصقه من الحافظة.~Ouvrez un fichier, glissez-le ici ou collez-le depuis le presse-papiers.~ফাইল খুলুন, এখানে টেনে আনুন বা ক্লিপবোর্ড থেকে পেস্ট করুন।~Abra um arquivo, arraste-o para cá ou cole da área de transferência.~Откройте файл, перетащите его сюда или вставьте из буфера обмена.~فائل کھولیں، یہاں کھینچ کر چھوڑیں یا کلپ بورڈ سے پیسٹ کریں۔
+Dosya aç~Open file~打开文件~फ़ाइल खोलें~Abrir archivo~فتح ملف~Ouvrir~ফাইল খুলুন~Abrir arquivo~Открыть файл~فائل کھولیں
+Panodan al~Paste image~粘贴图片~चित्र चिपकाएँ~Pegar imagen~لصق صورة~Coller l’image~ছবি পেস্ট করুন~Colar imagem~Вставить~تصویر پیسٹ کریں
+Geri al~Undo~撤销~पूर्ववत करें~Deshacer~تراجع~Annuler~পূর্বাবস্থায় ফেরান~Desfazer~Отменить~واپس کریں
+Maskeleri sil~Clear masks~清除遮盖~मास्क हटाएँ~Quitar máscaras~مسح الأقنعة~Effacer les masques~মাস্ক মুছুন~Limpar máscaras~Удалить маски~ماسک ہٹائیں
+Çalışma aracı~Editing tool~编辑工具~संपादन टूल~Herramienta~أداة التحرير~Outil d’édition~সম্পাদনা টুল~Ferramenta~Инструмент~ترمیمی ٹول
+Maske çiz~Draw mask~绘制遮盖~मास्क बनाएँ~Dibujar máscara~رسم قناع~Tracer un masque~মাস্ক আঁকুন~Desenhar máscara~Нарисовать маску~ماسک بنائیں
+Metin ve logoyu taşı~Move text and logo~移动文字与标志~टेक्स्ट और लोगो खिसकाएँ~Mover texto y logotipo~تحريك النص والشعار~Déplacer texte et logo~লেখা ও লোগো সরান~Mover texto e logotipo~Двигать текст и лого~متن اور لوگو منتقل کریں
+Serbest kalem~Freehand pen~自由画笔~मुक्तहस्त कलम~Lápiz libre~قلم حر~Crayon libre~মুক্তহস্ত কলম~Lápis livre~Свободное рисование~آزاد قلم
+Düz çizgi~Straight line~直线~सीधी रेखा~Línea recta~خط مستقيم~Ligne droite~সরল রেখা~Linha reta~Прямая линия~سیدھی لکیر
+Çizgi~Line~线条~रेखा~Línea~خط~Ligne~রেখা~Linha~Линия~لکیر
+Kalem~Pen~画笔~कलम~Lápiz~قلم~Crayon~কলম~Lápis~Перо~قلم
+Ok~Arrow~箭头~तीर~Flecha~سهم~Flèche~তীর~Seta~Стрелка~تیر
+Dikdörtgen~Rectangle~矩形~आयत~Rectángulo~مستطيل~Rectangle~আয়তক্ষেত্র~Retângulo~Прямоугольник~مستطیل
+Elips~Ellipse~椭圆~दीर्घवृत्त~Elipse~شكل بيضاوي~Ellipse~উপবৃত্ত~Elipse~Эллипс~بیضوی شکل
+Kalınlık (px)~Width (px)~线宽 (px)~मोटाई (px)~Grosor (px)~السماكة (px)~Épaisseur (px)~পুরুত্ব (px)~Espessura (px)~Толщина (px)~موٹائی (px)
+Çizim rengi~Stroke color~线条颜色~रेखा का रंग~Color de trazo~لون الرسم~Couleur du trait~রেখার রং~Cor do traço~Цвет линии~لکیر کا رنگ
+Seç~Choose~选择~चुनें~Elegir~اختيار~Choisir~বেছে নিন~Escolher~Выбрать~منتخب کریں
+Çıktı boyutu~Output size~输出尺寸~आउटपुट का आकार~Tamaño de salida~حجم الإخراج~Taille de sortie~আউটপুটের আকার~Tamanho de saída~Размер экспорта~آؤٹ پٹ کا سائز
+Orijinal~Original~原始尺寸~मूल आकार~Original~الأصلي~Original~মূল আকার~Original~Исходный~اصل سائز
+Mağaza~Store~商店~स्टोर~Tienda~المتجر~Boutique~স্টোর~Loja~Магазин~اسٹور
+Geniş~Wide~宽屏~चौड़ा~Horizontal~أفقي~Large~চওড়া~Horizontal~Широкий~چوڑا
+Kare~Square~正方形~वर्गाकार~Cuadrado~مربع~Carré~বর্গাকার~Quadrado~Квадрат~مربع
+Dikey~Portrait~竖版~लंबवत~Vertical~عمودي~Vertical~খাড়া~Vertical~Вертикальный~عمودی
+Özel ölçü~Custom size~自定义尺寸~कस्टम आकार~Personalizado~حجم مخصص~Personnalisé~নিজস্ব আকার~Personalizado~Свой размер~حسبِ ضرورت سائز
+Genişlik (px)~Width (px)~宽度 (px)~चौड़ाई (px)~Ancho (px)~العرض (px)~Largeur (px)~প্রস্থ (px)~Largura (px)~Ширина (px)~چوڑائی (px)
+Yükseklik (px)~Height (px)~高度 (px)~ऊँचाई (px)~Alto (px)~الارتفاع (px)~Hauteur (px)~উচ্চতা (px)~Altura (px)~Высота (px)~اونچائی (px)
+En-boy oranı korunur.~Aspect ratio is preserved.~保持宽高比。~चौड़ाई और ऊँचाई का अनुपात बना रहेगा।~Se conserva la relación de aspecto.~تُحفظ نسبة العرض إلى الارتفاع.~Les proportions sont conservées.~দৈর্ঘ্য-প্রস্থের অনুপাত বজায় থাকবে।~A proporção é preservada.~Пропорции сохраняются.~تناسب برقرار رہتا ہے۔
+1–8192 px; en fazla 30 MP.~1–8192 px; up to 30 MP.~1–8192 像素，最多 3000 万像素。~1–8192 px; अधिकतम 30 MP।~1–8192 px; hasta 30 MP.~1–8192 بكسل؛ حتى 30 ميغابكسل.~1–8192 px ; 30 Mpx max.~১–৮১৯২ px; সর্বোচ্চ ৩০ MP।~1–8192 px; até 30 MP.~1–8192 пикселей; до 30 Мп.~1–8192 px؛ زیادہ سے زیادہ 30 MP۔
+Metin ve filigran~Text and watermark~文字与水印~टेक्स्ट और वॉटरमार्क~Texto y marca de agua~النص والعلامة المائية~Texte et filigrane~লেখা ও জলছাপ~Texto e marca-d’água~Текст и водяной знак~متن اور واٹر مارک
+Metin~Text~文字~टेक्स्ट~Texto~النص~Texte~লেখা~Texto~Текст~متن
+Logo~Logo~标志~लोगो~Logotipo~الشعار~Logo~লোগো~Logotipo~Логотип~لوگو
+Logo seç~Choose logo~选择标志~लोगो चुनें~Elegir logotipo~اختيار شعار~Choisir un logo~লোগো নিন~Escolher logotipo~Выбрать лого~لوگو چنیں
+Kaldır~Remove~移除~हटाएँ~Quitar~إزالة~Retirer~সরান~Remover~Снять~ہٹائیں
+Logo seçilmedi~No logo selected~未选择标志~कोई लोगो नहीं चुना गया~Ningún logotipo seleccionado~لم يُختر شعار~Aucun logo sélectionné~কোনো লোগো বেছে নেওয়া হয়নি~Nenhum logotipo selecionado~Логотип не выбран~کوئی لوگو منتخب نہیں
+Düzenlenen öğe~Selected item~所选项目~चुना गया तत्व~Elemento seleccionado~العنصر المحدد~Élément sélectionné~নির্বাচিত উপাদান~Item selecionado~Выбранный элемент~منتخب آئٹم
+Boyut (%)~Size (%)~大小 (%)~आकार (%)~Tamaño (%)~الحجم (%)~Taille (%)~আকার (%)~Tamanho (%)~Размер (%)~سائز (%)
+Opaklık (%)~Opacity (%)~不透明度 (%)~अपारदर्शिता (%)~Opacidad (%)~التعتيم (%)~Opacité (%)~অস্বচ্ছতা (%)~Opacidade (%)~Непрозрачность (%)~غیر شفافیت (%)
+Metin rengi~Text color~文字颜色~टेक्स्ट का रंग~Color del texto~لون النص~Couleur~লেখার রং~Cor do texto~Цвет текста~متن کا رنگ
+Hizala~Align~对齐~संरेखण~Alinear~محاذاة~Aligner~সারিবদ্ধ~Alinhar~Выровнять~سیدھ
+Sağ alt~Bottom right~右下~नीचे दाएँ~Abajo a la derecha~أسفل اليمين~En bas à droite~নিচে ডানে~Inferior direita~Справа внизу~نیچے دائیں
+Sol alt~Bottom left~左下~नीचे बाएँ~Abajo a la izquierda~أسفل اليسار~En bas à gauche~নিচে বামে~Inferior esquerda~Слева внизу~نیچے بائیں
+Sağ üst~Top right~右上~ऊपर दाएँ~Arriba a la derecha~أعلى اليمين~En haut à droite~উপরে ডানে~Superior direita~Справа вверху~اوپر دائیں
+Sol üst~Top left~左上~ऊपर बाएँ~Arriba a la izquierda~أعلى اليسار~En haut à gauche~উপরে বামে~Superior esquerda~Слева вверху~اوپر بائیں
+Katman sırası için öğeye sağ tıkla.~Right-click an item to reorder it.~右键单击项目可调整图层顺序。~क्रम बदलने के लिए तत्व पर दायाँ क्लिक करें।~Haz clic derecho en un elemento para reordenarlo.~انقر بزر الفأرة الأيمن على العنصر لتغيير ترتيبه.~Clic droit sur un élément pour le réordonner.~ক্রম পাল্টাতে উপাদানে ডান ক্লিক করুন।~Clique com o botão direito no item para reordená-lo.~Щёлкните правой кнопкой по элементу, чтобы изменить порядок.~ترتیب بدلنے کے لیے آئٹم پر دایاں کلک کریں۔
+Çıktı önizlemesi~Output preview~输出预览~आउटपुट का पूर्वावलोकन~Vista previa~معاينة الإخراج~Aperçu du résultat~আউটপুটের পূর্বরূপ~Prévia da saída~Предпросмотр~آؤٹ پٹ کا پیش منظر
+PNG kaydet~Save PNG~保存 PNG~PNG सहेजें~Guardar PNG~حفظ PNG~Enregistrer le PNG~PNG সংরক্ষণ করুন~Salvar PNG~Сохранить PNG~PNG محفوظ کریں
+En öne getir~Bring to front~置于顶层~सबसे आगे लाएँ~Traer al frente~إحضار إلى المقدمة~Mettre au premier plan~সবার সামনে আনুন~Trazer para frente~На передний план~سب سے آگے لائیں
+En arkaya gönder~Send to back~置于底层~सबसे पीछे भेजें~Enviar al fondo~إرسال إلى الخلف~Mettre à l’arrière-plan~সবার পেছনে পাঠান~Enviar para trás~На задний план~سب سے پیچھے بھیجیں
+Bu noktadaki öğeler~Items at this point~此处的项目~इस बिंदु पर मौजूद तत्व~Elementos en este punto~العناصر عند هذه النقطة~Éléments à cet endroit~এই স্থানের উপাদান~Itens neste ponto~Элементы в этой точке~اس جگہ کے آئٹمز
+Maske~Mask~遮盖~मास्क~Máscara~قناع~Masque~মাস্ক~Máscara~Маска~ماسک
+Bu görselde maske yok. Yine de kaydedilsin mi?~This image has no masks. Save anyway?~此图片没有遮盖。仍要保存吗？~इस चित्र पर कोई मास्क नहीं है। फिर भी सहेजें?~Esta imagen no tiene máscaras. ¿Guardarla de todos modos?~لا توجد أقنعة في هذه الصورة. هل تريد الحفظ على أي حال؟~Cette image n’a pas de masque. L’enregistrer quand même ?~এই ছবিতে কোনো মাস্ক নেই। তবু সংরক্ষণ করবেন?~Esta imagem não tem máscaras. Salvar mesmo assim?~На изображении нет масок. Всё равно сохранить?~اس تصویر پر کوئی ماسک نہیں۔ پھر بھی محفوظ کریں؟
+Maskesiz PNG~Unmasked PNG~未遮盖的 PNG~बिना मास्क वाला PNG~PNG sin máscaras~PNG بلا أقنعة~PNG sans masque~মাস্ক ছাড়া PNG~PNG sem máscaras~PNG без масок~بغیر ماسک کا PNG
+Çıktı önizlemesi · {0} × {1} PNG~Output preview · {0} × {1} PNG~输出预览 · {0} × {1} PNG~आउटपुट पूर्वावलोकन · {0} × {1} PNG~Vista previa · {0} × {1} PNG~معاينة الإخراج · {0} × {1} PNG~Aperçu · PNG {0} × {1}~আউটপুটের পূর্বরূপ · {0} × {1} PNG~Prévia · {0} × {1} PNG~Предпросмотр · PNG {0} × {1}~آؤٹ پٹ کا پیش منظر · {0} × {1} PNG
+Kaynak {0} × {1}   ·   {2} maske, {3} çizim   ·   {4}~Source {0} × {1}   ·   Masks: {2}, drawings: {3}   ·   {4}~原图 {0} × {1}   ·   遮盖：{2}，绘图：{3}   ·   {4}~मूल {0} × {1}   ·   मास्क: {2}, चित्रांकन: {3}   ·   {4}~Origen {0} × {1}   ·   Máscaras: {2}, dibujos: {3}   ·   {4}~الأصل {0} × {1}   ·   الأقنعة: {2}، الرسومات: {3}   ·   {4}~Source {0} × {1}   ·   Masques : {2}, dessins : {3}   ·   {4}~মূল {0} × {1}   ·   মাস্ক: {2}, আঁকা: {3}   ·   {4}~Origem {0} × {1}   ·   Máscaras: {2}, desenhos: {3}   ·   {4}~Исходник {0} × {1}   ·   Маски: {2}, рисунки: {3}   ·   {4}~اصل {0} × {1}   ·   ماسک: {2}، خاکے: {3}   ·   {4}
+Özel ölçüyü düzelt~Check custom size~请检查自定义尺寸~कस्टम आकार जाँचें~Revisa el tamaño personalizado~تحقّق من الحجم المخصص~Vérifiez la taille personnalisée~নিজস্ব আকার যাচাই করুন~Confira o tamanho personalizado~Проверьте свой размер~حسبِ ضرورت سائز چیک کریں
+Tarayıcı açılamadı.~Could not open the browser.~无法打开浏览器。~ब्राउज़र नहीं खुल सका।~No se pudo abrir el navegador.~تعذّر فتح المتصفح.~Impossible d’ouvrir le navigateur.~ব্রাউজার খোলা যায়নি।~Não foi possível abrir o navegador.~Не удалось открыть браузер.~براؤزر نہیں کھل سکا۔
+Görsel seç~Choose image~选择图片~चित्र चुनें~Elegir imagen~اختيار صورة~Choisir une image~ছবি বেছে নিন~Escolher imagem~Выбрать изображение~تصویر منتخب کریں
+Görseller~Images~图片~चित्र~Imágenes~الصور~Images~ছবি~Imagens~Изображения~تصاویر
+PNG görsel~PNG image~PNG 图片~PNG चित्र~Imagen PNG~صورة PNG~Image PNG~PNG ছবি~Imagem PNG~Изображение PNG~PNG تصویر
+Filigran için logo seç~Choose a watermark logo~选择水印标志~वॉटरमार्क के लिए लोगो चुनें~Elige un logotipo para la marca de agua~اختيار شعار للعلامة المائية~Choisir un logo pour le filigrane~জলছাপের জন্য লোগো নিন~Escolha um logotipo para a marca-d’água~Выберите логотип для водяного знака~واٹر مارک کے لیے لوگو چنیں
+PNG dışa aktar~Export PNG~导出 PNG~PNG निर्यात करें~Exportar PNG~تصدير PNG~Exporter le PNG~PNG এক্সপোর্ট করুন~Exportar PNG~Экспорт PNG~PNG برآمد کریں
+PNG kaydedildi:~PNG saved:~已保存 PNG：~PNG सहेजा गया:~PNG guardado:~تم حفظ PNG:~PNG enregistré :~PNG সংরক্ষিত:~PNG salvo:~PNG сохранён:~PNG محفوظ ہو گیا:
+PNG uzantılı bir dosya adı seç.~Choose a filename ending in .png.~请选择以 .png 结尾的文件名。~ऐसा फ़ाइल नाम चुनें जिसके अंत में .png हो।~Elige un nombre de archivo que termine en .png.~اختر اسم ملف ينتهي بـ ‎.png.~Choisissez un nom de fichier se terminant par .png.~.png দিয়ে শেষ হয় এমন ফাইলের নাম দিন।~Escolha um nome de arquivo terminado em .png.~Укажите имя файла с расширением .png.~ایسا فائل نام منتخب کریں جس کے آخر میں .png ہو۔
+Orijinali korumak için farklı bir dosya adı seç.~Choose a different filename to keep the original.~请选择不同的文件名以保留原图。~मूल फ़ाइल रखने के लिए दूसरा नाम चुनें।~Elige otro nombre de archivo para conservar el original.~اختر اسم ملف آخر للاحتفاظ بالأصل.~Choisissez un autre nom pour conserver l’original.~মূল ফাইল রাখতে অন্য নাম বেছে নিন।~Escolha outro nome para preservar o original.~Выберите другое имя, чтобы сохранить оригинал.~اصل فائل محفوظ رکھنے کے لیے مختلف نام منتخب کریں۔
+Panoda görsel yok. Win+Shift+S ile bir alan yakalayıp tekrar dene.~No image in the clipboard. Capture an area with Win+Shift+S and try again.~剪贴板中没有图片。按 Win+Shift+S 截取区域后重试。~क्लिपबोर्ड में कोई चित्र नहीं है। Win+Shift+S से कोई क्षेत्र कैप्चर करें और फिर कोशिश करें।~No hay ninguna imagen en el portapapeles. Captura un área con Win+Shift+S y vuelve a intentarlo.~لا توجد صورة في الحافظة. التقط منطقة باستخدام Win+Shift+S ثم حاول مجددًا.~Aucune image dans le presse-papiers. Capturez une zone avec Win+Shift+S et réessayez.~ক্লিপবোর্ডে ছবি নেই। Win+Shift+S দিয়ে একটি অংশ ক্যাপচার করে আবার চেষ্টা করুন।~Não há imagem na área de transferência. Capture uma área com Win+Shift+S e tente novamente.~В буфере обмена нет изображения. Захватите область с помощью Win+Shift+S и повторите попытку.~کلپ بورڈ میں تصویر نہیں ہے۔ Win+Shift+S سے کوئی حصہ کیپچر کر کے دوبارہ کوشش کریں۔
+Pano okunamadı; tekrar dene.~Could not read the clipboard. Try again.~无法读取剪贴板，请重试。~क्लिपबोर्ड पढ़ा नहीं जा सका। फिर कोशिश करें।~No se pudo leer el portapapeles. Vuelve a intentarlo.~تعذّرت قراءة الحافظة. حاول مجددًا.~Impossible de lire le presse-papiers. Réessayez.~ক্লিপবোর্ড পড়া যায়নি। আবার চেষ্টা করুন।~Não foi possível ler a área de transferência. Tente novamente.~Не удалось прочитать буфер обмена. Повторите попытку.~کلپ بورڈ پڑھا نہیں جا سکا۔ دوبارہ کوشش کریں۔
+Görsel açılamadı.~Could not open the image.~无法打开图片。~चित्र नहीं खुल सका।~No se pudo abrir la imagen.~تعذّر فتح الصورة.~Impossible d’ouvrir l’image.~ছবি খোলা যায়নি।~Não foi possível abrir a imagem.~Не удалось открыть изображение.~تصویر نہیں کھل سکی۔
+Logo açılamadı.~Could not open the logo.~无法打开标志。~लोगो नहीं खुल सका।~No se pudo abrir el logotipo.~تعذّر فتح الشعار.~Impossible d’ouvrir le logo.~লোগো খোলা যায়নি।~Não foi possível abrir o logotipo.~Не удалось открыть логотип.~لوگو نہیں کھل سکا۔
+Önizleme oluşturulamadı.~Could not create a preview.~无法生成预览。~पूर्वावलोकन नहीं बन सका।~No se pudo generar la vista previa.~تعذّر إنشاء المعاينة.~Impossible de créer l’aperçu.~পূর্বরূপ তৈরি করা যায়নি।~Não foi possível gerar a prévia.~Не удалось создать предпросмотр.~پیش منظر نہیں بن سکا۔
+Dosya kaydedilemedi.~Could not save the file.~无法保存文件。~फ़ाइल सहेजी नहीं जा सकी।~No se pudo guardar el archivo.~تعذّر حفظ الملف.~Impossible d’enregistrer le fichier.~ফাইল সংরক্ষণ করা যায়নি।~Não foi possível salvar o arquivo.~Не удалось сохранить файл.~فائل محفوظ نہیں ہو سکی۔
+En fazla 30 megapiksel bir görsel seç.~Choose an image up to 30 megapixels.~请选择不超过 3000 万像素的图片。~30 मेगापिक्सेल तक का चित्र चुनें।~Elige una imagen de hasta 30 megapíxeles.~اختر صورة لا تتجاوز 30 ميغابكسل.~Choisissez une image de 30 mégapixels maximum.~সর্বোচ্চ ৩০ মেগাপিক্সেলের ছবি বেছে নিন।~Escolha uma imagem de até 30 megapixels.~Выберите изображение не более 30 мегапикселей.~زیادہ سے زیادہ 30 میگا پکسل کی تصویر منتخب کریں۔

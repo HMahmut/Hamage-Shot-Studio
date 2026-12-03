@@ -1,0 +1,11 @@
+dist/
+bin/
+obj/
+.vs/
+*.user
+*.pfx
+*.p12
+*.snk
+*.msix
+*.zip
+.env*
